@@ -13,6 +13,11 @@
   * Explicit Instructions
   * The system is stupid, you are smart
 * Python is an example for both
-  
+### Object Oriented Programming, Functional Programming, Procedural
+* Object Oriented Programming == Defining classes, objects of those classes, and methods
+* Functional Programming == like a mathematical function
+* Procedural == A set of steps
+* Imperative -> Procedural -> OOP
+* Declarative -> Functional -> OOP
 
 
