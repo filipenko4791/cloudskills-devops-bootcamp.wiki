@@ -17,7 +17,7 @@
 * Object Oriented Programming == Defining classes, objects of those classes, and methods
 * Functional Programming == like a mathematical function
 * Procedural == A set of steps
-* Imperative -> Procedural -> OOP
+* Imperative -> Procedural -> OOP (Depending on your programming style wanted, OOP is possible for both)
 * Declarative -> Functional -> OOP
 
 
