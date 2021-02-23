@@ -26,3 +26,7 @@ Key Takeaways:
 * Give the people the option to use your code as a function or like a standard command line
 * Make Code reusable
 * Avoid hard coded parameters
+
+## Project 4: Linting in PowerShell and Python
+* What is linting? 
+`Linting is the automated checking of your source code for programmatic and stylistic errors. This is done by using a lint tool (otherwise known as linter). ... The term linting originally comes from a Unix utility for C. There are many code linters available for various programming languages today.`
