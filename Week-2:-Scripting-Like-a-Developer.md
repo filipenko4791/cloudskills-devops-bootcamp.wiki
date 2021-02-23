@@ -43,3 +43,12 @@
 `Linting is the automated checking of your source code for programmatic and stylistic errors. This is done by using a lint tool (otherwise known as linter). ... The term linting originally comes from a Unix utility for C. There are many code linters available for various programming languages today.`
 * Linting == automated way to ensure your code looks the way you want it to look
 * Install Python Linter: `pip install pylint`
+* Linting Command for PS: Invoke-ScriptAnalyzer -Path .
+* Linting Command for py: pylint file
+
+### Key Takeaways:
+* Linting enables you to provide good code and also gives you best practices
+
+## Project 5: Testing in PowerShell and Python
+### Hacks:
+* Test command PS: invoke-pester .\New-ResourceGroup_test.ps1
