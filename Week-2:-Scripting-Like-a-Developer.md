@@ -22,13 +22,21 @@
 
 # Projects
 ## Project 3: Reusable and clean PowerShell code
-Key Takeaways:
+
+### Hacks:
+* Install AZ module for PS: https://docs.microsoft.com/en-us/powershell/azure/install-az-ps?view=azps-5.5.0
+* Azure PowerShell != Azure CLI
+* Azure PowerShell is strictly for Windows PowerShell and PowerShell Core
+* Azure CLI has cross-platform support for Windows, Mac and Linux
+
+### Key Takeaways:
 * Give the people the option to use your code as a function or like a standard command line
 * Make Code reusable
 * Avoid hard coded parameters
+
 
 ## Project 4: Linting in PowerShell and Python
 * What is linting? 
 `Linting is the automated checking of your source code for programmatic and stylistic errors. This is done by using a lint tool (otherwise known as linter). ... The term linting originally comes from a Unix utility for C. There are many code linters available for various programming languages today.`
 * Linting == automated way to ensure your code looks the way you want it to look
-* `pip install pylint`
+* Command: `pip install pylint`
