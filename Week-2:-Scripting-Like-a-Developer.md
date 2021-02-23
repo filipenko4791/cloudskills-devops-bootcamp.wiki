@@ -53,6 +53,7 @@
 ### Hacks:
 * Test command PS: invoke-pester .\New-ResourceGroup_test.ps1
 * To Test with Pester you need to install Pester Module: Install-Module -Name Pester -RequiredVersion 5.0.2
+* Link to Pester Framework: https://pester.dev
 
 ### Key Takeaways:
 * When you test have every angle in mind!
