@@ -20,7 +20,7 @@
 * Imperative -> Procedural -> OOP (Depending on your programming style wanted, OOP is possible for both)
 * Declarative -> Functional -> OOP
 
-#Projects
-##Project 3: Reusebale and clean PowerShell code
+# Projects
+## Project 3: Reusable and clean PowerShell code
 Key Takeaways:
 * Give the people the option to use your code as a function
