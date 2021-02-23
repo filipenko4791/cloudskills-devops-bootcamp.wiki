@@ -24,3 +24,5 @@
 ## Project 3: Reusable and clean PowerShell code
 Key Takeaways:
 * Give the people the option to use your code as a function or like a standard command line
+* Make Code reusable
+* Avoid hard coded parameters
