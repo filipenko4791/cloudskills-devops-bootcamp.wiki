@@ -47,8 +47,13 @@
 * Linting Command for py: pylint file
 
 ### Key Takeaways:
-* Linting enables you to provide good code and also gives you best practices
+* Linting enables you to provide good code and also gives you best practices.
 
 ## Project 5: Testing in PowerShell and Python
 ### Hacks:
 * Test command PS: invoke-pester .\New-ResourceGroup_test.ps1
+* To Test with Pester you need to install Pester Module: Install-Module -Name Pester -RequiredVersion 5.0.2
+
+### Key Takeaways:
+* When you test have every angle in mind!
+
