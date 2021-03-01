@@ -9,4 +9,4 @@
   * Transparency 
 
 # Projects
-## Building an ARM template for Virtual Machine deployment in Azure
+## Project 1: Building an ARM template for Virtual Machine deployment in Azure
