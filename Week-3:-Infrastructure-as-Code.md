@@ -10,3 +10,8 @@
 
 # Projects
 ## Project 1: Building an ARM template for Virtual Machine deployment in Azure
+* Install Azure ARM extension in VS Code
+* Install Azure CLI
+* `az login`
+* `az deployment group create --resource-group cloudskillsbootcamp --template-file .\template.json -p admin Passwort=""`
+
