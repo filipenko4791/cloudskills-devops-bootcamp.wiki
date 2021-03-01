@@ -1,6 +1,5 @@
 # Lecture
-
-### What is Infrastructure as Code?
+## What is Infrastructure as Code?
 * Defining Infrastructure with code an manage it like a developer (functions, parameters, ....)
 * bridging the caps and improve collaborations
 * Automation needs upfront investment (doing the task is faster than automating it, BUT it is faster automated the next times) vs. consider: How often do you do the task in the future, how much faster will you be by automating it
@@ -9,4 +8,5 @@
   * Consistency
   * Transparency 
 
-
+# Projects
+## Building an ARM template for Virtual Machine deployment in Azure
