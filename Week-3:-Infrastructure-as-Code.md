@@ -15,4 +15,4 @@
 * `az login`
 * `az deployment group create --resource-group cloudskillsbootcamp --template-file .\template.json -p admin Passwort=""`
 * `[Errno 2] No such file or directory: '.\\template2.json'`
-
+* To fix error don't use the slashes for the filename: `az deployment group create --resource-group cloudskillsbootcamp --template-file .\template.json -p admin Passwort=""`
